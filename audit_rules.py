@@ -17,8 +17,8 @@ EXPECTED = {
     "admin_group_members": set(),
     "crontabs": {"ubuntu"},
     "cron_d": {"certbot", "e2scrub_all"},
-    "sudoers_d": {"90-cloud-init-users", "README"},
-    "ubuntu_keys": {"claude-stage-qc-admin"},
+    "sudoers_d": {"90-cloud-init-users", "README", "deploy-construction"},
+    "ubuntu_keys": {"claude-stage-qc-admin", "github-actions-construction"},
     "public_ports": {"22", "80", "443"},
 }
 PROTECTIONS = ("nginx", "appjail", "fail2ban", "unattended-upgrades", "ssh")
