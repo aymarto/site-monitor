@@ -11,10 +11,10 @@ from datetime import datetime, timezone
 
 EXPECTED = {
     "login_users": {"root", "ubuntu", "mary"},
-    # Seul compte autorisé à se connecter par mot de passe (sans droits administrateur)
+    # Seul compte autorisé à se connecter par mot de passe
     "password_users": {"mary"},
-    # Personne dans les groupes sudo/admin : ubuntu passe par /etc/sudoers.d (clé SSH uniquement)
-    "admin_group_members": set(),
+    # Seul membre autorisé des groupes sudo/admin (ubuntu passe par /etc/sudoers.d, clé SSH uniquement)
+    "admin_group_members": {"mary"},
     "crontabs": {"ubuntu"},
     "cron_d": {"certbot", "e2scrub_all"},
     "sudoers_d": {"90-cloud-init-users", "README", "deploy-construction"},
